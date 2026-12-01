@@ -71,7 +71,6 @@ uv run poe simulator --sequence sequences/sign-message-at-address.txt  --device 
 # Tools
 uv run poe simulator --sequence sequences/tools-datum-tool.txt  --sd --device $device
 uv run poe simulator --sequence sequences/tools-check-sd.txt  --sd --device $device
-uv run poe simulator --sequence sequences/tools-create-QR.txt  --sd --device $device
 # uv run poe simulator --sequence sequences/tools-mnemonic.txt  --sd --device $device
 uv run poe simulator --sequence sequences/tools-device-tests-test-suite.txt  --sd --device $device
 uv run poe simulator --sequence sequences/tools-print-test-qr.txt  --sd --device $device
